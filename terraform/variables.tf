@@ -2,7 +2,7 @@ variable "aws_region" {
   description = "Región de AWS"
   default     = "us-east-1"
 }
-
+# directorio donde se almacenarán los ZIPs de las lambdas
 variable "lambda_zip_dir" {
   description = "Directorio donde se almacenarán los ZIPs de las lambdas"
   default     = "./build"
